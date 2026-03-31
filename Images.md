@@ -15,7 +15,7 @@ Image paths are relative to the `assets/` directory and do not include the `asse
 Mandatory:
 * Double enclosing curly brackets
 * Percent icon inside of both starting and closing brackets
-* <image ... > tag containing attributes
+* `<image ... >` tag containing attributes
 * `path` attribute containing path to image file
 
 Optional:
