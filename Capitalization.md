@@ -1,3 +1,5 @@
+## Headings and Titles
+
 For document titles, headings, sub-headings, tables and figures, use Title case.
 
 For headings, use Title case. Capitalize:
