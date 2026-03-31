@@ -1,4 +1,4 @@
-The preferred method for adding images to the documentation is using the `image.html` shortcode syntax. This method allows you to modify the image size and apply various attributes. 
+The preferred method for adding images to the documentation is using the `image.html` shortcode syntax. This method allows you to modify the image size and apply various attributes. If you need to add additional functionality to the image shortcode you can edit `image.html` in the `/layouts/shortcodes/` directory of the repository.
 
 ## Formats 
 Images can be in JPEG, WEBP, PNG or SVG format. For screen shots, high-resolution PNGs are preferred. For system diagrams, SVG images are preferred. We recommend avoiding JPEG format to maintain image quality. If you are compressing screenshots or vector graphics, it is strongly recommended to convert to WEBP format rather than JPEG.
@@ -41,4 +41,12 @@ This next example demonstrates how to include images for the dark mode:
   path="/images/quickstart/light/sunstone_login_page.png"
   alt="Sunstone login" align="center" width="50%" mb="20px"
 >}}
+```
+
+## Legacy Format
+
+The OpenNebula documentation also contains some images included using the default Markdown sytax:
+
+```
+![image1](/images/sunstone_user_info_quotas.png)
 ```
