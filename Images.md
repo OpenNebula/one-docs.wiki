@@ -10,7 +10,7 @@ The minimal syntax to invoke the image shortcode is the following:
 {{% path="/images/path/to/image.png" %}}
 ```
 
-Image paths are relative to the `assets/` directory and do not include the `assets/` directory. If you add images, we recommend to use folders inside the `/assets/images` directories to group images belonging to the same document or documentation category. 
+Image paths are relative to the `assets/` directory and do not include the `assets/` directory. If you add images, we recommend using folders inside the `/assets/images` directories to group images belonging to the same document or documentation category. 
 
 Mandatory:
 * Double enclosing curly brackets
