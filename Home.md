@@ -17,6 +17,26 @@ The OpenNebula documentation is written using numerous guidelines and standards.
 * [Code and Command Line](https://github.com/OpenNebula/website/wiki/Code-and-Command-Line)
 * [Branding](https://github.com/OpenNebula/website/wiki/Branding)
 
+## Quick Reference
+
+The following details a recommended workflow for creating new documentation.
+
+1. Consider the type of documentation you are creating:
+
+Which document type are you creating? Refer to the [Document Type Guide](https://github.com/OpenNebula/website/wiki/Document-Type) and consider the following things:
+
+* Who is it for?
+  * A new user or an advanced user?
+  * An engineer or an administrator?
+
+* What is the aim of the documentation?
+  * Describe concepts or system architecture - Explanatory documentation
+  * Teaching a user how to do something new - Tutorial 
+  * Describing a procedure for an advanced user to achieve a specific aim - How-to guide
+  * Outlining arguments or parameters of an API - Reference
+
+2. 
+
 ## Documentation Versioning
 
 Versioning of the documentation is achieved using separate branches for each release, while the latest documentation is maintained in the `master` branch. The documentation corresponding to the most recent versions of OpenNebula is contained is maintained in the following branches:
