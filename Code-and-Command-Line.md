@@ -12,7 +12,35 @@ Use lower case placeholders for textual inputs such as usernames and upper case 
 
 CLI commands should not include terminal prompts such as `root@jumphost:~$` since this interferes with the user copying and pasting the command. Only include prompts in command line examples to explicitly show the user how the prompt should appear. For example, if you intend to show the user what they should expect to see on the command line after invoking a virtual environment.
 
-## Code
+**CLI Commands and Output Examples**:
+
+CLI commands and output examples should always be presented in separate fenced codeblocks to allow the user to copy the command directly and visually differentiate the command and output (which receive different formatting). Use the `shell` language identifier for the CLI command and the `default` language identifier for the output:
+
+````
+```shell
+kubectl -n dynamo-cloud get deploy,pod,svc
+```
+```default
+NAME                                                                 READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/dynamo-platform-dynamo-operator-controller-manager   1/1     1            1           27h
+deployment.apps/dynamo-platform-nats-box                             1/1     1            1           27h
+```
+````
+
+## Code and Configuration Files
+
+Code and configuration file examples should be given the appropriate language identifier for the example. The following list shows the language identifiers currently used in the OpenNebula documentation:
+
+* `json` - JSON
+* `python` - Python
+* `ruby` - Ruby
+* `go` - Google Go
+* `yaml` - YAML
+* `xml` - XML
+* `jsx` - React JSX
+* `hcl` - HashiCorp Configuration Language (TerraForm)
+* `ini` - INI configuration file
+* `text` - Text file
 
 ## Examples
 
