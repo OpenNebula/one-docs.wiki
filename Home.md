@@ -59,7 +59,7 @@ We recommend that the images are normally centered and cover a maximum of 80%-90
 
 #### Code and CLI commands
 
-Code and CLI commands can be added to the document using the [Fenced Codeblock Syntax](https://www.markdownguide.org/extended-syntax/#fenced-code-blocks). The codeblock is openned and closed by three backticks - ``` - you should also include the intended highlighting style after the openning backticks.
+Code and CLI commands can be added to the document using the [Fenced Codeblock Syntax](https://www.markdownguide.org/extended-syntax/#fenced-code-blocks). The codeblock is opened and closed by three backticks - ``` - you should also include the intended highlighting style after the openning backticks. Refer to the [Code and Command Line Guide](https://github.com/OpenNebula/website/wiki/Code-and-Command-Line) for more details.
 
 **Examples**:
 
