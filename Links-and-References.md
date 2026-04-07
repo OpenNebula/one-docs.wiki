@@ -30,5 +30,5 @@ The hash symol can be used to refer to a subsection of a document (`md` must be 
 ```
 
 > [!NOTE]
->The full path to the documentation is not strictly needed. If the document is uniquely named, Hugo will resolve the link. However, if the document is likely to clash with other names the full path should be included. For example, multiple sections of the documentation have an `overview.md` file, if only `overview.md` is used in the `relref` shortcode, Hugo will fail to resolve the clashing names and produce an error.
+>The full path to the documentation is not strictly needed. If the document is uniquely named, Hugo will resolve the link. However, if the document is likely to clash with other names the full path should be included. For example, multiple sections of the documentation include an `overview.md` file, if only `overview.md` is used in the `relref` shortcode, Hugo will fail to resolve the clashing names and produce an error.
 
