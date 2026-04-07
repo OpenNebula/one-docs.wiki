@@ -55,15 +55,23 @@ Use the image shortcode syntax to include the image:
 {{< image path="/images/ISO/00-onepoc_arch.svg" alt="OnePOC Arch" align="center" width="80%" >}}
 ```
 
-We recommend that the images are normally centered and cover a maximum of 80%-90% of the container, which makes the text easier to follow. 
+We recommend that the images are normally centered and cover a maximum of 80%-90% of the container, which makes the text easier to follow. Please refer to the [Documentation Images Guide](https://github.com/OpenNebula/website/wiki/Images) for more details.
 
 #### Code and CLI commands
 
-Code and CLI commands can be added to the document using the [Fenced Codeblock Syntax](https://www.markdownguide.org/extended-syntax/#fenced-code-blocks). The codeblock is opened and closed by three backticks - ``` - you should also include the intended highlighting style after the openning backticks. Refer to the [Code and Command Line Guide](https://github.com/OpenNebula/website/wiki/Code-and-Command-Line) for more details.
+Code and CLI commands can be added to the document using the [Fenced Codeblock Syntax](https://www.markdownguide.org/extended-syntax/#fenced-code-blocks). The codeblock is opened and closed by three backticks - ``` - you should also include the intended highlighting style after the openning backticks. Refer to the [Code and Command Line Guide](https://github.com/OpenNebula/website/wiki/Code-and-Command-Line) for more details. 
 
-**Examples**:
+**CLI commands**:
 
-CLI command:
+For CLI commands, ideally the user should be able to copy and paste the command and execute it without editing. Therefore, do not include command line prompts in commands intended for the user to copy and paste. Only include prompts if you intend to demonstrate to the user how the prompt should appear (for example after invoking a virtual environment). You should also separate command CLI commands intended for the user to run and their example output. Use the `shell` language identifier for CLI commands and `default` for their example output. 
+
+Where the user input to the command is required, highlight with closing `<chevrons>` the required input. Use lower case for textual input such as usernames and use upper case for numerical IDs or IP addresses, e.g.:
+
+```
+onetemplate instantiate <TEMPLATE_ID> --name <vm_name> --nic <vnet_name>
+``` 
+
+CLI command and output example:
 
 ````
 ```shell
@@ -85,7 +93,32 @@ Use following to login:
 ```
 ````
 
-JSON file:
+**Code and Configuration Files**:
+
+For code and configuration files, use the appropriate language identifier for the code block, the mose common in the OpenNebula documentation include:
+
+* `json` - JSON
+* `python` - Python
+* `ruby` - Ruby
+* `yaml` - YAML
+* `xml` - XML
+
+Similarly to the command line, use `<chevrons>` to highlight where user input is required: 
+
+Python code block example:
+
+````
+```python
+import pyone
+
+one = pyone.OneServer("http://one:2633/RPC2", session="<username>:<password>" )
+hostpool = one.hostpool.info()
+host = hostpool.HOST[0]
+id = host.ID
+```
+````
+
+JSON file example:
 
 ````
 ```json
@@ -98,6 +131,14 @@ JSON file:
 }
 ```
 ````
+
+#### Language
+
+Finally, ensure that the documenation conforms to the language style guide by referring to the following guidelines:
+
+* [Capitalization](https://github.com/OpenNebula/website/wiki/Capitalization)
+* [Spelling](https://github.com/OpenNebula/website/wiki/Capitalization)
+* [Writing Style](https://github.com/OpenNebula/website/wiki/Writing-Style)
 
 ## Documentation Versioning
 
