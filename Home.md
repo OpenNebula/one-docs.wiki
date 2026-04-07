@@ -43,7 +43,23 @@ Consider how to structure the document following the [Document Structure Guide](
 * Follow a linear structure as much as possible - i.e. a single execution path, avoid options where possible
 * Fix versions: avoid advising the user to "install the latest version" since future versions might change or break functionality
 
-### 3. Include images, code and CLI commands as needed
+### 3. Include links to internal and external documentation
+
+Refer to other parts of the OpenNebula documenation using the `relref` shortcode:
+
+```
+Please see the [Installation Guide]({{% relref "software/installation_process/manual_installation/overview.md" %}}) for more details.
+```
+
+Refer to external documentation or websites with the standard Markdown syntax:
+
+```
+Visit the [Hugo Documentation](https://gohugo.io/documentation/) for details.
+```
+
+Refer to the Wiki guide about [Links and References](https://github.com/OpenNebula/website/wiki/Links-and-References) for more details.
+
+### 4. Include images, code and CLI commands as needed
 
 #### Images
 
