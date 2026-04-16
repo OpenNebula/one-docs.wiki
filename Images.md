@@ -7,7 +7,7 @@ Images can be in JPEG, WEBP, PNG or SVG format. For screen shots, high-resolutio
 The minimal syntax to invoke the image shortcode is the following:
 
 ```
-{{% path="/images/path/to/image.png" %}}
+{{% < image path="/images/path/to/image.png" > %}}
 ```
 
 Image paths are relative to the `assets/` directory and do not include the `assets/` directory. If you add images, we recommend using folders inside the `/assets/images` directories to group images belonging to the same document or documentation category. 
@@ -50,3 +50,5 @@ The OpenNebula documentation also contains some images included using the defaul
 ```
 ![image1](/images/sunstone_user_info_quotas.png)
 ```
+
+It is recommended to alter images included using the legacy format to the shortcode format detailed above.
