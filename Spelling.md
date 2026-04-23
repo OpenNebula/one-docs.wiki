@@ -1,6 +1,6 @@
 ## Spelling and Punctuation
 
-Follow US English spelling and punctuation.
+Follow US English spelling and punctuation rules.
 
 If in doubt about spelling, refer to the [Merriam-Webster Dictionary](https://www.merriam-webster.com/).
 

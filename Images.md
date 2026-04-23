@@ -45,7 +45,7 @@ This next example demonstrates how to include images for the dark mode:
 
 ## Legacy Format
 
-The OpenNebula documentation also contains some images included using the default markdown sytax:
+The OpenNebula documentation also contains some images included using the default markdown syntax:
 
 ```
 ![image1](/images/sunstone_user_info_quotas.png)
