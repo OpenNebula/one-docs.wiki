@@ -45,7 +45,7 @@ Consider how to structure the document following the [Document Structure Guide](
 
 ### 3. Include links to internal and external documentation
 
-Refer to other parts of the OpenNebula documenation using the `relref` shortcode:
+Refer to other parts of the OpenNebula documentation using the `relref` shortcode:
 
 ```
 Please see the [Installation Guide]({{% relref "software/installation_process/manual_installation/overview.md" %}}) for more details.
@@ -111,7 +111,7 @@ Use following to login:
 
 **Code and Configuration Files**:
 
-For code and configuration files, use the appropriate language identifier for the code block, the mose common in the OpenNebula documentation include:
+For code and configuration files, use the appropriate language identifier for the code block, the most common in the OpenNebula documentation include:
 
 * `json` - JSON
 * `python` - Python
@@ -150,7 +150,7 @@ JSON file example:
 
 #### Language
 
-Finally, ensure that the documenation conforms to the language style guide by referring to the following guidelines:
+Finally, ensure that the documentation conforms to the language style guide by referring to the following guidelines:
 
 * [Capitalization](https://github.com/OpenNebula/website/wiki/Capitalization)
 * [Spelling](https://github.com/OpenNebula/website/wiki/Capitalization)
@@ -169,6 +169,6 @@ Versioning of the documentation is achieved using separate branches for each rel
     * [one-7.0](https://github.com/OpenNebula/website/tree/one-7.0)
     * [one-7.0-maintenance](https://github.com/OpenNebula/website/tree/one-7.0-maintenance)
 
-Maintenance branches are used for maintenance releases of major version updates. Dopcumentation related to bug fixes and backported features from later versions are included in the maintenance branches. Maintenace branches are merged into their respective major branches upon the release of a maintenance update.
+Maintenance branches are used for maintenance releases of major version updates. Documentation related to bug fixes and backported features from later versions are included in the maintenance branches. Maintenance branches are merged into their respective major branches upon the release of a maintenance update.
 
 The documentation for versions 6.10 and lower is maintained in a [separate repository](https://github.com/OpenNebula/docs).
