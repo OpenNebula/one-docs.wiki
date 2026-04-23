@@ -35,3 +35,7 @@ OpenNebula docs including technical and promotional material usually capitalize 
 * Provider
 * Provision 
 * Concepts or sets of principles that are referenced several times throughout the documentation, such as the OpenNebula Reference Architecture
+
+## Branding
+
+Capitalization should be also be respected for products and brands within the OpenNebula ecosystem, including internal components, such as OneForm or OneDeploy, as well as external tools used with OpenNebula, such as NetApp or AlmaLinux. Please refer to the [Branding Guide](https://github.com/OpenNebula/website/wiki/Branding) for more details.
