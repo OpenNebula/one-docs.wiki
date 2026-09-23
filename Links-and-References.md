@@ -7,7 +7,7 @@ For external links, use the standard Markdown link syntax:
 
 For example:
 
-```
+```html
 For additional options on installing Ansible, please visit the [Ansible Installation Guide](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html).
 ```
 
@@ -17,15 +17,15 @@ When referring to other parts of the documentation use the `relref` shortcode. T
 
 The `relref` shortcode syntax is as follows:
 
-```
+```html
 [Validation with LLM Inferencing]({{% relref "solutions/ai_factory_blueprints/direct_ai_execution/llm_inference_certification" %}})
 ```
 
-Use two curly brackets and a % sign to enclose the appropriate link inside double quotation marks. It is recommended to include the full path to the documentation file relative to (but not including) the `content/` directory. You may use the `Copy Relative Path` option in the VScode right-click context menu. Adding `.md` to the end of the file is optional. 
+Use two curly brackets and a % sign to enclose the appropriate link inside double quotation marks. It is recommended to include the full path to the documentation file relative to (but not including) the `content/` directory. You may find the the `Copy Relative Path` option in the VScode right-click context menu useful. Adding `.md` to the end of the file is optional. 
 
 The hash symbol can be used to refer to a subsection of a document (`md` must be included in this case). The subsection reference must be in lower case with spaces replaced by hyphens:
 
-```
+```html
 [Front-end]({{% relref "software/installation_process/manual_installation/front_end_installation.md#frontend-installation" %}})
 ```
 
