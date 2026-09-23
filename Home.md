@@ -4,6 +4,17 @@ Welcome to the OpenNebula documentation repository.
 
 This repository contains the documentation for the OpenNebula system. The documentation is updated here as part of a Docs-as-Code process to keep the documentation in line with the evolving OpenNebula system.
 
+## Contributing to the Documentation
+
+* If you are contributing to the documentation as an external collaborator, **please FORK this repository** and **create a new branch** for your documentation updates. 
+* If you are contributing to the documentation as an **OpenNebula developer or a partner with write access** to this repository, **please CLONE this repository** and **create a new branch** for your documentation updates.
+
+The documentation is written in [Markdown](https://www.markdownguide.org/) and built using Hugo with the Docsy theme. While making documentation updates, to ensure they render correctly, it is recommended to build and preview the documentation locally. Follow the [Documentation Build Guide](https://github.com/OpenNebula/one-docs/wiki/Build) for details.
+
+The guidelines below in this document give guidance for style, formatting, links, images and adding code blocks. 
+
+Once you have completed your documentation updates, submit a pull request targetting the relevant [version branch or master branch](#documentation-versioning) and request a review from the appropriate member of the OpenNebula development team. 
+
 ## Creating and Editing Documentation
 
 The OpenNebula documentation is written using numerous guidelines and standards. The following pages give style and formatting guidance for different documentation aspects:
@@ -47,13 +58,13 @@ Consider how to structure the document following the [Document Structure Guide](
 
 Refer to other parts of the OpenNebula documentation using the `relref` shortcode:
 
-```
+```html
 Please see the [Installation Guide]({{% relref "software/installation_process/manual_installation/overview.md" %}}) for more details.
 ```
 
 Refer to external documentation or websites with the standard Markdown syntax:
 
-```
+```html
 Visit the [Hugo Documentation](https://gohugo.io/documentation/) for details.
 ```
 
@@ -148,7 +159,7 @@ JSON file example:
 ```
 ````
 
-#### Language
+## Language
 
 Finally, ensure that the documentation conforms to the language style guide by referring to the following guidelines:
 
@@ -162,6 +173,9 @@ Versioning of the documentation is achieved using separate branches for each rel
 
 * OpenNebula dev:
     * [master](https://github.com/OpenNebula/website/tree/master) - this is where the latest updates exist
+* OpenNebula 7.2:
+    * [one-7.4](https://github.com/OpenNebula/website/tree/one-7.4)
+    * [one-7.4-maintenance](https://github.com/OpenNebula/website/tree/one-7.4-maintenance)
 * OpenNebula 7.2:
     * [one-7.2](https://github.com/OpenNebula/website/tree/one-7.2)
     * [one-7.2-maintenance](https://github.com/OpenNebula/website/tree/one-7.2-maintenance)
