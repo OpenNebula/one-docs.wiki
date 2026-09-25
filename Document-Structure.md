@@ -1,5 +1,47 @@
 # Structuring the Document
 
+## Frontmatter
+
+Hugo uses frontmatter to define document titles, the appearance and order in the Table of Contents (ToC) and associated metadata such as descriptions and tags. 
+
+The frontmatter is contained between YAML frontmatter delimiters (`---`) at the start of the document. The following is a minimal frontmatter example: 
+
+```yaml
+---
+title: "Kubernetes Quick Start with OneKS"
+linkTitle: "Kubernetes with OneKS"
+date: "2026-07-29"
+type: docs
+weight: 4
+---
+```
+
+The following table outlines the frontmatter fields and their purpose:
+
+| **Field** | **Mandatory?** | **Purpose** |
+|-------|---------|-----------|
+| `title` | YES | The title as it will appear at the top of the document |
+| linkTitle` | NO | The title as it will appear in the left hand ToC (often shortened) |
+| `date` | NO | The date that the documentation was authored** |
+| `weight` | SUGGESTED | Defines the sorting order of pages or sections in the left hand ToC |
+| `tags` | NO | Tags for defining topics (not currently exposed) |
+| `cardTitle` | NO | This can be used to use a different title in the section summary card |
+
+## Headings
+
+Headings follow the standard [markdown heading syntax](https://www.markdownguide.org/basic-syntax/), with hashes `#` to define the header level. 
+
+| **Markdown**             | **HTML**                   | **Rendered**              |
+|--------------------------|----------------------------|---------------------------|
+| `# Heading level 1`	     | `<h1>Heading level 1</h1>`	| <h1>Heading level 1</h1>  |
+| `## Heading level 2`	   | `<h2>Heading level 2</h2>`	| <h2>Heading level 2</h2>  |
+| `### Heading level 3`	   | `<h3>Heading level 3</h3>`	| <h3>Heading level 3</h3>  |
+| `#### Heading level 4`   | `<h4>Heading level 4</h4>`	| <h4>Heading level 4</h4>  |
+| `##### Heading level 5`	 | `<h5>Heading level 5</h5>`	| <h5>Heading level 5</h5>  |
+| `###### Heading level 6` | `<h6>Heading level 6</h6>` | <h6>Heading level 6</h6>  |
+
+There is no need for a level 1 header in the markdown of OpenNebula documentation. The title in the frontmatter serves as the level 1 header. Principal sections of a document should be outlined by level 2 headers (`##`), these will appear in the right hand ToC for quick navigation. Subsections with level 3 or more will not appear in the right hand ToC, but are useful for delineating subsections, use accordingly.
+
 ## Tutorials and How-tos
 
 In the introduction, provide basic information about the tutorial:
