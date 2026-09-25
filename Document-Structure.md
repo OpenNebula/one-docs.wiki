@@ -21,7 +21,7 @@ The following table outlines the frontmatter fields and their purpose:
 | **Field** | **Mandatory?** | **Purpose** |
 |-------|---------|-----------|
 | `title` | YES | The title as it will appear at the top of the document |
-| linkTitle` | NO | The title as it will appear in the left hand ToC (often shortened) |
+| `linkTitle` | SUGGESTED | The title as it will appear in the left hand ToC (often shortened) |
 | `date` | NO | The date that the documentation was authored** |
 | `weight` | SUGGESTED | Defines the sorting order of pages or sections in the left hand ToC |
 | `tags` | NO | Tags for defining topics (not currently exposed) |
