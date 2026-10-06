@@ -22,7 +22,7 @@ The OpenNebula documentation is written using numerous guidelines and standards.
 * [Document Type](https://github.com/OpenNebula/website/wiki/Document-Type)
 * [Writing Style](https://github.com/OpenNebula/website/wiki/Writing-Style)
 * [Capitalization](https://github.com/OpenNebula/website/wiki/Capitalization)
-* [Spelling](https://github.com/OpenNebula/website/wiki/Spellikng)
+* [Spelling](https://github.com/OpenNebula/website/wiki/Spelling)
 * [Links and References](https://github.com/OpenNebula/website/wiki/Links-and-References)
 * [Images](https://github.com/OpenNebula/website/wiki/Images)
 * [Code and Command Line](https://github.com/OpenNebula/website/wiki/Code-and-Command-Line)
