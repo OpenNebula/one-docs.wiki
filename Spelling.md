@@ -32,6 +32,10 @@ If you want to emphasize a feature, GUI element or component name use **bold tex
 
 > In the left-hand pane, select **Storage**, then **Datastores**.
 
+For compound left menu navigation, use a breadcrumb style list with `->` in between each section, all in bold. Example:
+
+> `In Sunstone, go to **Instances -> Virtual Routers**`
+
 If instead you want to emphasize a *concept* or *key point*, use *italics* (like in this sentence and in the example below):
 
 > Check the *private* IP of the VR.
