@@ -1,3 +1,16 @@
+When including a link in the documentation, provide:
+
+* Context information - specially, what the reader will obtain by following the link  
+* Link title, though not necessarily the literal title of the linked page
+
+For example:
+
+> For additional options on installing Ansible, please refer to the [Ansible documentation](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html).
+
+Avoid:
+
+> For additional options on installing Ansible, please see [here](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html).
+
 ## External Links
 
 For external links, use the standard Markdown link syntax:
