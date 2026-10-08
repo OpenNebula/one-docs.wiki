@@ -16,15 +16,15 @@ Avoid “click on,” just say “click \<item\>,” e.g.:
 
 When referring to nested menus or any other hierarchical element, such as a pane that includes tabs, mention them from largest to smallest whenever possible. Preferably use `->` to create a breadcrumb-like appearance. When using arrows, use the double asterisks at the beginning and end of the list, for example:
 
-> Click **Storage —\> Datastores —\> Backups**.
+> `Click **Storage —\> Datastores —\> Backups**.`
 
 Alternatively, without arrows:
 
-> Click **Storage**, then **Datastores**, then **Backups**.
+> `Click **Storage**, then **Datastores**, then **Backups**.`
 
 Avoid verbosity such as:
 
-> Click **Backups** in the **Datastores** section of the **Storage** submenu.
+> `Click **Backups** in the **Datastores** section of the **Storage** submenu.`
 
 If applicable, don’t hesitate to mention the software component, for example if the previous step involved the CLI and the reader now has to operate on the GUI, be sure to mention the change:
 
