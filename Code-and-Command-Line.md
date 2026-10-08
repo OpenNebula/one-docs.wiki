@@ -21,6 +21,12 @@ ssh -L 8443:<VM_IP>:8443 <user>@<REMOTE_IP>
 
 Use lower case placeholders for textual inputs such as usernames and upper case placeholders for numerical IDs and IP addresses.
 
+If a command includes mutually exclusive arguments, separate them with the `|` sign:
+
+> `onevm stop <VM ID range|VM ID list>`
+
+To avoid ambiguities, list command arguments in their long form if available, for example `--all` instead of `-a`.
+
 CLI commands should avoid including terminal prompts such as `root@jumphost:~$` since this interferes with the user copying and pasting the command. Only include prompts in command line examples to explicitly show the user how the prompt should appear. For example, if you intend to show the user what they should expect to see on the command line after invoking a virtual environment.
 
 **CLI Commands with Output Examples**:
