@@ -38,4 +38,4 @@ OpenNebula docs including technical and promotional material usually capitalize 
 
 ## Branding
 
-Capitalization should be also be respected for products and brands within the OpenNebula ecosystem, including internal components, such as OneForm or OneDeploy, as well as external tools used with OpenNebula, such as NetApp or AlmaLinux. Please refer to the [Branding Guide](https://github.com/OpenNebula/website/wiki/Branding) for more details.
+Capitalization should be also be respected for products and brands within the OpenNebula ecosystem, including internal components, such as OneForm or OneDeploy, as well as external tools used with OpenNebula, such as NetApp or AlmaLinux. Please refer to the [Branding Guide](https://github.com/OpenNebula/one-docs/wiki/Branding) for more details.

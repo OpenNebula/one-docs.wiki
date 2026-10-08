@@ -19,14 +19,14 @@ Once you have completed your documentation updates, submit a pull request target
 
 The OpenNebula documentation is written using numerous guidelines and standards. The following pages give style and formatting guidance for different documentation aspects:
 
-* [Document Type](https://github.com/OpenNebula/website/wiki/Document-Type)
-* [Writing Style](https://github.com/OpenNebula/website/wiki/Writing-Style)
-* [Capitalization](https://github.com/OpenNebula/website/wiki/Capitalization)
+* [Document Type](https://github.com/OpenNebula/one-docs/wiki/Document-Type)
+* [Writing Style](https://github.com/OpenNebula/one-docs/wiki/Writing-Style)
+* [Capitalization](https://github.com/OpenNebula/one-docs/wiki/Capitalization)
 * [Spelling and Punctuation](https://github.com/OpenNebula/one-docs/wiki/Spelling-and-Punctuation)
-* [Links and References](https://github.com/OpenNebula/website/wiki/Links-and-References)
-* [Images](https://github.com/OpenNebula/website/wiki/Images)
-* [Code and Command Line](https://github.com/OpenNebula/website/wiki/Code-and-Command-Line)
-* [Branding](https://github.com/OpenNebula/website/wiki/Branding)
+* [Links and References](https://github.com/OpenNebula/one-docs/wiki/Links-and-References)
+* [Images](https://github.com/OpenNebula/one-docs/wiki/Images)
+* [Code and Command Line](https://github.com/OpenNebula/one-docs/wiki/Code-and-Command-Line)
+* [Branding](https://github.com/OpenNebula/one-docs/wiki/Branding)
 
 ## Quick Reference
 
@@ -34,7 +34,7 @@ The following details a recommended workflow for creating new documentation.
 
 ### 1. Consider the type of documentation you are creating:
 
-  Which document type are you creating? Refer to the [Document Type Guide](https://github.com/OpenNebula/website/wiki/Document-Type) and consider the following things:
+  Which document type are you creating? Refer to the [Document Type Guide](https://github.com/OpenNebula/one-docs/wiki/Document-Type) and consider the following things:
 
   * Who is it for?
     * A new user or an advanced user?
@@ -48,7 +48,7 @@ The following details a recommended workflow for creating new documentation.
 
 ### 2. Structure the document 
 
-Consider how to structure the document following the [Document Structure Guide](https://github.com/OpenNebula/website/wiki/Document-Structure). Keep in mind the following considerations:
+Consider how to structure the document following the [Document Structure Guide](https://github.com/OpenNebula/one-docs/wiki/Document-Structure). Keep in mind the following considerations:
 
 * Include an introduction that states the aim of the documentation
 * Follow a linear structure as much as possible - i.e. a single execution path, avoid options where possible
@@ -68,7 +68,7 @@ Refer to external documentation or websites with the standard Markdown syntax:
 Visit the [Hugo Documentation](https://gohugo.io/documentation/) for details.
 ```
 
-Refer to the Wiki guide about [Links and References](https://github.com/OpenNebula/website/wiki/Links-and-References) for more details.
+Refer to the Wiki guide about [Links and References](https://github.com/OpenNebula/one-docs/wiki/Links-and-References) for more details.
 
 ### 4. Include images, code and CLI commands as needed
 
@@ -82,11 +82,11 @@ Use the image shortcode syntax to include the image:
 {{< image path="/images/ISO/00-onepoc_arch.svg" alt="OnePOC Arch" align="center" width="80%" >}}
 ```
 
-We recommend that the images are normally centered and cover a maximum of 80%-90% of the container, which makes the text easier to follow. Please refer to the [Documentation Images Guide](https://github.com/OpenNebula/website/wiki/Images) for more details.
+We recommend that the images are normally centered and cover a maximum of 80%-90% of the container, which makes the text easier to follow. Please refer to the [Documentation Images Guide](https://github.com/OpenNebula/one-docs/wiki/Images) for more details.
 
 #### Code and CLI commands
 
-Code and CLI commands can be added to the document using the [Fenced Codeblock Syntax](https://www.markdownguide.org/extended-syntax/#fenced-code-blocks). The codeblock is opened and closed by three backticks - ``` - you should also include the intended highlighting style after the opening backticks. Refer to the [Code and Command Line Guide](https://github.com/OpenNebula/website/wiki/Code-and-Command-Line) for more details. 
+Code and CLI commands can be added to the document using the [Fenced Codeblock Syntax](https://www.markdownguide.org/extended-syntax/#fenced-code-blocks). The codeblock is opened and closed by three backticks - ``` - you should also include the intended highlighting style after the opening backticks. Refer to the [Code and Command Line Guide](https://github.com/OpenNebula/one-docs/wiki/Code-and-Command-Line) for more details. 
 
 **CLI commands**:
 
@@ -163,25 +163,25 @@ JSON file example:
 
 Finally, ensure that the documentation conforms to the language style guide by referring to the following guidelines:
 
-* [Capitalization](https://github.com/OpenNebula/website/wiki/Capitalization)
-* [Spelling](https://github.com/OpenNebula/website/wiki/Capitalization)
-* [Writing Style](https://github.com/OpenNebula/website/wiki/Writing-Style)
+* [Capitalization](https://github.com/OpenNebula/one-docs/wiki/Capitalization)
+* [Spelling](https://github.com/OpenNebula/one-docs/wiki/Capitalization)
+* [Writing Style](https://github.com/OpenNebula/one-docs/wiki/Writing-Style)
 
 ## Documentation Versioning
 
 Versioning of the documentation is achieved using separate branches for each release, while the latest documentation is maintained in the `master` branch. The documentation corresponding to the most recent versions of OpenNebula is contained is maintained in the following branches:
 
 * OpenNebula dev:
-    * [master](https://github.com/OpenNebula/website/tree/master) - this is where the latest updates exist
+    * [master](https://github.com/OpenNebula/one-docs/tree/master) - this is where the latest updates exist
 * OpenNebula 7.2:
-    * [one-7.4](https://github.com/OpenNebula/website/tree/one-7.4)
-    * [one-7.4-maintenance](https://github.com/OpenNebula/website/tree/one-7.4-maintenance)
+    * [one-7.4](https://github.com/OpenNebula/one-docs/tree/one-7.4)
+    * [one-7.4-maintenance](https://github.com/OpenNebula/one-docs/tree/one-7.4-maintenance)
 * OpenNebula 7.2:
-    * [one-7.2](https://github.com/OpenNebula/website/tree/one-7.2)
-    * [one-7.2-maintenance](https://github.com/OpenNebula/website/tree/one-7.2-maintenance)
+    * [one-7.2](https://github.com/OpenNebula/one-docs/tree/one-7.2)
+    * [one-7.2-maintenance](https://github.com/OpenNebula/one-docs/tree/one-7.2-maintenance)
 * OpenNebula 7.0:
-    * [one-7.0](https://github.com/OpenNebula/website/tree/one-7.0)
-    * [one-7.0-maintenance](https://github.com/OpenNebula/website/tree/one-7.0-maintenance)
+    * [one-7.0](https://github.com/OpenNebula/one-docs/tree/one-7.0)
+    * [one-7.0-maintenance](https://github.com/OpenNebula/one-docs/tree/one-7.0-maintenance)
 
 Maintenance branches are used for maintenance releases of major version updates. Documentation related to bug fixes and backported features from later versions are included in the maintenance branches. Maintenance branches are merged into their respective major branches upon the release of a maintenance update.
 
