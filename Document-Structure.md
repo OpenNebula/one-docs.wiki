@@ -112,6 +112,15 @@ In a tutorial or how-to, it’s recommended to include the high-level steps at t
 
 Defining and numbering substeps is optional. It can help in some cases where the required steps can be clearly grouped according to partial goals.
 
+#### Steps as Sections
+
+Many tutorials benefit from being divided up into sections by level 2 headings (## Heading 2), since these appear in the right hand ToC and divide the document up nicely. Use a level 2 heading for each section and a colon after the step number, remembering to use title case. For example:
+
+`## Step 1: Installing the Prerequisites`
+`## Step 2: Booting the Virtual Machine`
+
+See the [AI-ready Kubernetes Guide](https://docs.opennebula.io/7.4/solutions/ai_factory_blueprints/containerized_ai_execution/ai_ready_k8s/#step-1-configure-the-oneks-nodegroup-template-to-use-the-gpu) for an example.
+
 #### Lists of Steps
 
 If listing short, simple steps, put the goal at the beginning of the sentence that presents the list, e.g.:
