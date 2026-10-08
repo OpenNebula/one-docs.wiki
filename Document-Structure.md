@@ -89,3 +89,70 @@ It does not try to explain, but to *describe* and sometimes to *define*.
 Ideally it should maintain a standard format throughout the document, like a dictionary. To achieve this, it may be useful to structure the information in tables or predefined paragraph styles.
 
 Reference documents should be complete. The reader should know that the document is the most complete description of its subject. A good example in the OpenNebula docs is the [Virtual Machines States Reference](https://docs.opennebula.io/stable/integration_and_development/references/vm_states.html). At the beginning it states that it is a *complete reference*, and links to other docs where the reader may find simplified explanations of its subject. It then uses a standardized format (a table) to list all VM states and provide an explanation for each.
+
+## Steps
+
+Steps are used most often in procedural docs such as tutorials and how-to guides.
+
+### Steps Numbering
+
+In a tutorial or how-to, it’s recommended to include the high-level steps at the beginning of the doc (see [above](#tutorials-and-how-tos)). Optionally, we can include substeps, for example if one of those high-level steps involves actions which themselves require distinct steps. In this case we can number the substeps as if they were subheadings within a document section. For example:
+
+1. Prepare the VM in AWS.  
+   1.1. Log in to the EC2 VM.
+     - Generate an SSH key pair.
+     - Download the PEM file to your machine.
+     - Set the appropriate permissions.
+     - Log in to the EC2 VM.
+
+   1.2. Update the VM Operating System.
+     - Become root.
+     - Update the repositories.
+     - \[etc.\]
+
+Defining and numbering substeps is optional. It can help in some cases where the required steps can be clearly grouped according to partial goals.
+
+#### Lists of Steps
+
+If listing short, simple steps, put the goal at the beginning of the sentence that presents the list, e.g.:
+
+> To instantiate the VM, follow these steps:
+>    1. Step
+>    2. Step
+
+> [!TIP]
+> Some handy phrases to avoid constantly repeating “follow these steps”:
+> 
+>   * follow the below steps  
+>   * complete these steps  
+>   * complete the following steps
+
+#### Listing Steps in a Single Sentence
+
+If possible, try to state only one instruction (step) per sentence. For example:
+
+> In the Provision type drop-down menu, select `metal`. In Provider type, select `AWS`.
+
+Sometimes, however, this is undesirable, as in:
+
+> Enter your password. Click Next.
+
+For these cases, separate the steps with `, then`. For example:
+
+> Enter your password, then click Next.
+
+Try to use the same style for steps separation throughout the documentation; this helps the reader to process that information instantly.
+
+Try to avoid placing three steps in a single sentence, but if you do, use:
+
+> \<Step 1\>, \<Step 2\>, and \<Step 3\>. |
+
+For example:
+
+> To provision the cluster, open the left-hand pane, select Provisions, and click the plus ![Plus icon](/development_operations/opennebula/images/plus_icon_dark.png) icon on the right.
+
+#### Referencing Steps
+
+Mention and link to previous steps when relevant, for example if the reader needs to apply information that was gathered in a previous step. For example:
+
+> Fill in the form with the credentials you defined in [Step 2](#steps-numbering).
