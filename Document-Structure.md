@@ -156,3 +156,12 @@ For example:
 Mention and link to previous steps when relevant, for example if the reader needs to apply information that was gathered in a previous step. For example:
 
 > Fill in the form with the credentials you defined in [Step 2](#steps-numbering).
+
+
+## Diagrams
+
+Request new or updated diagrams for your document as early as possible, to avoid bottlenecks.
+
+Before requesting a new diagram, check if there is a file suitable for your needs that you can reuse. This is the [Official List of Diagrams](https://docs.google.com/spreadsheets/d/1lXNNWwgJz8wNAiBaf4h-SYOxqoYyofGMIf65F226fFI/edit?gid=0#gid=0) used in the documentation. This list does not include screenshots.
+
+For more details about where to locate an existing file, or place a new one, refer to [Config for Displaying Images](on_doc_site_adm#config-for-displaying-images).
