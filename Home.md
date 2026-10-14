@@ -20,12 +20,14 @@ Once you have completed your documentation updates, submit a pull request target
 The OpenNebula documentation is written using numerous guidelines and standards. The following pages give style and formatting guidance for different documentation aspects:
 
 * [Document Type](https://github.com/OpenNebula/one-docs/wiki/Document-Type)
+* [Document Structure](https://github.com/OpenNebula/one-docs/wiki/Document-Structure)
 * [Writing Style](https://github.com/OpenNebula/one-docs/wiki/Writing-Style)
 * [Capitalization](https://github.com/OpenNebula/one-docs/wiki/Capitalization)
 * [Spelling and Punctuation](https://github.com/OpenNebula/one-docs/wiki/Spelling-and-Punctuation)
 * [Links and References](https://github.com/OpenNebula/one-docs/wiki/Links-and-References)
 * [Images](https://github.com/OpenNebula/one-docs/wiki/Images)
 * [Code and Command Line](https://github.com/OpenNebula/one-docs/wiki/Code-and-Command-Line)
+* [Tables](https://github.com/OpenNebula/one-docs/wiki/Tables)
 * [Branding](https://github.com/OpenNebula/one-docs/wiki/Branding)
 
 ## Quick Reference
