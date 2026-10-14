@@ -27,8 +27,10 @@ The OpenNebula documentation is written using numerous guidelines and standards.
 * [Links and References](https://github.com/OpenNebula/one-docs/wiki/Links-and-References)
 * [Images](https://github.com/OpenNebula/one-docs/wiki/Images)
 * [Code and Command Line](https://github.com/OpenNebula/one-docs/wiki/Code-and-Command-Line)
+* [Hints and Warnings](https://github.com/OpenNebula/one-docs/wiki/Hints-and-Warnings)
 * [Tables](https://github.com/OpenNebula/one-docs/wiki/Tables)
 * [Branding](https://github.com/OpenNebula/one-docs/wiki/Branding)
+* [GUI Documentation](https://github.com/OpenNebula/one-docs/wiki/GUI-Documentation)
 
 ## Quick Reference
 
