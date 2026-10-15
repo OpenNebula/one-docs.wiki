@@ -14,12 +14,12 @@ This example outlines the key elements. The boundaries of each column are define
 | Header          | Title           |
 | Paragraph       | Text            |
 
-Table headings should always be set in bold, using the double asterisk syntax. E.g. `**Column heading**`.
+Table headings should always be set in bold, using the double asterisk syntax. E.g. `**Column heading**`. Table headings should also generally be in sentence case, unless referring to something that would naturally be expressed in title case (such as a product name).
 
-Tables can be formated with alignment for better readability in the markdown as above, but they also render the same in the documentation if not as below:
+Tables can be formatted with alignment for better readability in the markdown as above, but they also render the same in the documentation if not as below:
 
 ```
-| Syntax | Description |
+| **Syntax** | **Description** |
 | --- | ----------- |
 | Header | Title |
 | Paragraph | Text |
@@ -30,7 +30,7 @@ Generally, smaller tables benefit from better readability in the markdown. Howev
 Column text alignment can also be controlled like so:
 
 ```
-| Syntax      | Description | Test Text     |
+| **Syntax**      | **Description** | **Test text**     |
 | :---        |    :----:   |          ---: |
 | Header      | Title       | Here's this   |
 | Paragraph   | Text        | And more      |
@@ -38,7 +38,7 @@ Column text alignment can also be controlled like so:
 
 Which renders like this:
 
-| Syntax      | Description | Test Text     |
+| **Syntax**      | **Description** | **Test text**     |
 | :---        |    :----:   |          ---: |
 | Header      | Title       | Here's this   |
 | Paragraph   | Text        | And more      |
