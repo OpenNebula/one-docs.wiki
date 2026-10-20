@@ -23,7 +23,7 @@ Use lower case placeholders for textual inputs such as usernames and upper case 
 
 If a command includes mutually exclusive arguments, separate them with the `|` sign:
 
-> `onevm stop <VM ID range|VM ID list>`
+> `onevm stop <VM_ID range|VM_ID list>`
 
 To avoid ambiguities, list command arguments in their long form if available, for example `--all` instead of `-a`.
 
